@@ -1,70 +1,67 @@
-# Getting Started with Create React App
+# Smart Vending Machine
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Proyek ini adalah sistem lengkap untuk **Smart Vending Machine** yang terdiri dari antarmuka Web (React), Backend API (Node.js), dan Aplikasi Mobile (React Native / Expo).
 
-## Available Scripts
+## 🌟 Fitur Utama
 
-In the project directory, you can run:
+### 1. Fitur Pelanggan (Customer)
+- **Katalog Produk:** Pelanggan dapat melihat daftar produk yang tersedia di dalam mesin vending secara interaktif.
+- **Keranjang Belanja (Cart):** Memilih dan memasukkan beberapa produk sekaligus ke dalam keranjang sebelum melakukan proses pembayaran.
+- **Transaksi:** Melakukan proses checkout/pembayaran produk secara digital.
 
-### `npm start`
+### 2. Fitur Admin (Admin Panel)
+- **Manajemen Inventori:** Admin dapat menambah, mengubah, atau menghapus produk dari mesin vending.
+- **Laporan Transaksi:** Melihat seluruh riwayat transaksi (penjualan) yang pernah terjadi melalui mesin.
+- **Dashboard Admin:** Antarmuka khusus untuk memonitor status produk dan aktivitas secara keseluruhan.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 3. Autentikasi dan Keamanan
+- **Login & Register:** Sistem autentikasi pengguna baik untuk pelanggan biasa maupun Admin.
+- **Verifikasi (Verify):** Keamanan ekstra untuk proses login / verifikasi akun.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 4. Fitur Real-time
+- **Socket.io Integration:** Pembaruan status produk, stok, dan transaksi berjalan secara real-time tanpa harus me-refresh halaman (menggunakan WebSocket).
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📂 Struktur Proyek
 
-### `npm run build`
+- `/src` : Source code untuk Frontend Web (React.js). Terdapat halaman utama seperti `CustomerPage`, `AdminPage`, `LoginPage`, dan `TransactionPage`.
+- `/backend` : Server dan API yang dibangun menggunakan Node.js dan Express. Mengatur rute, database (`db.js`), dan logika pengontrol (`vendingController.js`).
+- `/smartvendingmachine` : Source code untuk Aplikasi Mobile yang dibangun dengan React Native (Expo).
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🚀 Panduan Penggunaan (Getting Started)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 1. Menjalankan Backend API
+Buka terminal baru, lalu masuk ke folder backend dan jalankan server:
+```bash
+cd backend
+npm install
+npm start
+```
 
-### `npm run eject`
+### 2. Menjalankan Frontend Web (React)
+Buka terminal baru di direktori utama (root), lalu jalankan perintah berikut:
+```bash
+npm install
+npm start
+```
+Aplikasi web akan terbuka otomatis di [http://localhost:3000](http://localhost:3000).
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 3. Menjalankan Aplikasi Mobile (Expo)
+Buka terminal baru, lalu masuk ke folder aplikasi mobile Expo dan jalankan server Expo:
+```bash
+cd smartvendingmachine
+npm install
+npm run start
+```
+Anda bisa membuka aplikasi mobile tersebut menggunakan aplikasi **Expo Go** di smartphone Anda dengan melakukan scan QR Code yang muncul di terminal.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🛠️ Teknologi yang Digunakan
+- **Frontend Web:** React.js, HTML, CSS
+- **Mobile App:** React Native, Expo
+- **Backend:** Node.js, Express.js
+- **Real-time Engine:** Socket.io
